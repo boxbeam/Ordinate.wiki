@@ -48,3 +48,5 @@ ArgType<Person> personType = ArgType.of("person", people);
 ```
 
 Passing the map, this will automatically create an ArgType that parses by fetching from the map and completes using its key set. Easy!
+
+Next up, learn about [Context Providers](https://github.com/Redempt/Ordinate/wiki/Context-Providers).
