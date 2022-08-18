@@ -32,4 +32,4 @@ public void add(CommandSender sender, int a, int b) {
 
 And now, if someone runs `add 1 2`, they will have the result of the addition sent to them.
 
-The sender is always passed as the first argument to a method hook, followed by arguments.
+The sender is always passed as the first argument to a method hook, followed by arguments. Next up, we'll be learning more about arguments with [Subcommands and Advanced Arguments](https://github.com/Redempt/Ordinate/wiki/Subcommands-and-Advanced-Arguments).
