@@ -70,4 +70,4 @@ add int:a int:b {
 }
 ```
 
-With this hook added, our command specification in the command file is complete. However, the command needs one more thing to actually run: A method to be called to execute the command. To learn more, read on about Method Hooks.
+With this hook added, our command specification in the command file is complete. However, the command needs one more thing to actually run: A method to be called to execute the command. To learn more, read on about [Method Hooks](https://github.com/Redempt/Ordinate/wiki/Method-Hooks).
