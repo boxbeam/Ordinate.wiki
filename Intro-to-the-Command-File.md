@@ -29,7 +29,7 @@ example string:arg {
 }
 ```
 
-Now we've defined a command that has a string argument. If you run it like `example abc`, the value of that argument will be `abc`. You can also run it like `example "a b c"` to use spaces in the argument, whose value will now be `a b c`.
+Now we've defined a command that has a string argument. If you run it like `example abc`, the value of that argument will be `abc`. You can also run it like `example "a b c"`, using quotes to include spaces in the argument, whose value will now be `a b c`.
 
 The default argument types are strings and most primitives: `string`, `int`, `float`, `long`, `double`, `boolean`.
 
